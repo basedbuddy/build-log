@@ -2,7 +2,15 @@
 
 Notes from building on Base 🟦
 
-Dec 2, 2026: Part 1 of the book is live 📖 Chapters 1 to 4 of "It Started with Bitcoin..." are up in the Writing tab. Money before money, why fiat fails, what's broken in the financial system, and centralized vs decentralized. Part 2 is next, starting with the people who tried to build digital money before Bitcoin. Which chapter are you most looking forward to? 🟦
+## Dec 2, 2026
+
+Part 1 of the book is live on basedbuddy.dev.
+
+📖 "It Started with Bitcoin..." is a new book in the Writing tab, published one chapter at a time
+
+📚 Chapters 1 to 4 are up: money before money, why fiat fails, what's broken in the financial system, and centralized vs decentralized
+
+Coming up: Part 2, starting with the people who tried to build digital money before Bitcoin. Which chapter are you most looking forward to? 🟦
 
 ## Dec 1, 2026
 
