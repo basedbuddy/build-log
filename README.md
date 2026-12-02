@@ -4,13 +4,15 @@ Notes from building on Base 🟦
 
 ## Dec 2, 2026
 
-Part 1 of the book is live on basedbuddy.dev.
+The whole book is live on basedbuddy.dev.
 
-📖 "It Started with Bitcoin..." is a new book in the Writing tab, published one chapter at a time
+📖 "It Started with Bitcoin..." is complete in the Writing tab, all 25 chapters across 4 parts, from the problem with money to where crypto is going
 
-📚 Chapters 1 to 4 are up: money before money, why fiat fails, what's broken in the financial system, and centralized vs decentralized
+🔗 Added a section on oracles, how Chainlink and others bring real world data onchain, and what happens when that data gets manipulated
 
-Coming up: Part 2, starting with the people who tried to build digital money before Bitcoin. Which chapter are you most looking forward to? 🟦
+🎨 The Writing library rows now match the Offchain entry style
+
+Coming up: more for every section of the site. Which chapter was your favorite? 🟦
 
 ## Dec 1, 2026
 
