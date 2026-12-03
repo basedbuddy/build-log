@@ -4,13 +4,21 @@ Notes from building on Base 🟦
 
 ## Dec 2, 2026
 
-The whole book is live on basedbuddy.dev.
+The whole book is live, and every tab on basedbuddy.dev now has something real.
 
 📖 "It Started with Bitcoin..." is complete in the Writing tab, all 25 chapters across 4 parts, from the problem with money to where crypto is going
 
 🔗 Added a section on oracles, how Chainlink and others bring real world data onchain, and what happens when that data gets manipulated
 
 🎨 The Writing library rows now match the Offchain entry style
+
+🟦 The Onchain tab has real content now. Added an AI Agents on Base page with the idea, what the agents will do and where the build stands
+
+🧪 Added a Lexigotchi first look, my first time beta testing on Base. A word pet game, think Scrabble meets Wordle
+
+🎨 The Onchain cards now match the Offchain style
+
+✍️ Wrote my first article, Where Stocks Meet Agents on Base, on tokenized stocks and AI agents. It is in the Writing tab and on X
 
 Coming up: more for every section of the site. Which chapter was your favorite? 🟦
 
