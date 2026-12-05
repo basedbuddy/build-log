@@ -2,6 +2,26 @@
 
 Notes from building on Base 🟦
 
+## Dec 4, 2026
+
+Big day for Base: two contracts, a live stats tool and a lot of data. 🟦
+
+⛓️ BuddyGM is live on Base. One GM per wallet per UTC day, with a streak and a best streak. Verified on Basescan: 0x47788572d8f40df80E23da90B2111B408CeC0d77
+
+🏅 BuddyGMBadge is live too. Four soulbound badges with fully onchain art: Early Bird, Morning Regular, Streak Master and GM Legend, earned at your first GM and at 7, 30 and 100 day streaks. Verified on Basescan: 0xb1eaA8A791b8844701d71FF00E66F5DC4424C078
+
+🌅 The GM page is live in the Onchain tab with a shareable GM card and a leaderboard of the longest streaks.
+
+📊 Base Pulse is live in Offchain Quick Tools. 17 metrics across chain health, RWAs, tokenized stocks, payments, x402 and AI agents, Basenames and protocols. Pick your metrics, switch between 24h, 7d and 30d, and share a card to X. Real numbers, up or down.
+
+🗂️ Data comes from five free sources: DefiLlama, growthepie, Coinbase, DexScreener and CoinGecko. If one source goes down, only its tiles are affected.
+
+📅 Some sources only give a current number, so Base Pulse now saves a daily snapshot to build its own history.
+
+💻 Public repo: github.com/basedbuddy/base-pulse
+
+Coming up: a new mini game and more Quick Tools.
+
 ## Dec 2, 2026
 
 The whole book is live, and every tab on basedbuddy.dev now has something real.
